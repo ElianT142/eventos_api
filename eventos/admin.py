@@ -19,4 +19,4 @@ class EventoAdmin(admin.ModelAdmin):
 class InscripcionAdmin(admin.ModelAdmin):
     list_display = ("nombre", "correo", "evento", "cantidad", "creada")
     list_filter = ("evento",)
-    search_fields = ("nombre", "correo", "evento_   _nombre")
+    search_fields = ("nombre", "correo", "evento__nombre")
